@@ -29,7 +29,7 @@ pub struct CategoryRelationships {
 
 #[derive(Serialize, Debug, Clone)]
 pub struct CategoryId {
-    id: String,
+    pub id: String,
 }
 
 impl CategoryId {
