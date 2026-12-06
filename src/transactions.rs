@@ -148,9 +148,7 @@ impl RestPath<()> for TransactionListResponse {
 
 impl RestPath<&PageLink<TransactionListResponse>> for TransactionListResponse {
     fn get_path(link: &PageLink<TransactionListResponse>) -> Result<String, restson::Error> {
-        let url = String::from("transactions?") + link.params();
-        println!("Link: {}", url);
-        Ok(url)
+        Ok(String::from("transactions?") + link.params())
     }
 }
 
